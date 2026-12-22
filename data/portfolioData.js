@@ -19,7 +19,7 @@ export const personalInfo = {
   experienceHighlight: "Professional development and real-world project experience",
   
   // Social and Contact links - easily configurable
-  email: "aathiskumar.dev@gmail.com", // Configurable email address
+  email: "aathiskumaraathis@gmail.com", // Configurable email address
   github: "https://github.com/Aathiskumar2004",
   linkedin: "https://www.linkedin.com/in/aathiskumar", // Configurable LinkedIn profile
   resumeUrl: "/resume.pdf", // Configurable PDF path in public/
