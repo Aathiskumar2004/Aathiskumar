@@ -1,6 +1,6 @@
-# Aathis Kumar G. | Premium Full Stack Developer Portfolio
+# AATHIS KUMAR G | Premium Full Stack Developer Portfolio
 
-A modern, high-performance, and handcrafted personal developer portfolio website for **Aathis Kumar G.**, Full Stack Developer from Tamil Nadu, India.
+A modern, high-performance, and handcrafted personal developer portfolio website for **AATHIS KUMAR G**, Full Stack Developer from Tamil Nadu, India.
 
 Built with **Next.js 14 App Router**, **JavaScript**, **Tailwind CSS**, **Framer Motion**, and **Lucide React**.
 
@@ -88,5 +88,5 @@ All portfolio content is centralized in a single file for easy maintenance:
 
 ## 📄 License
 
-Designed and developed by **Aathis Kumar G.**  
+Designed and developed by **AATHIS KUMAR G**  
 © 2026 Aathis Kumar. All rights reserved.

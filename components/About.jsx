@@ -23,9 +23,11 @@ export default function About() {
             <span>01 / {aboutData.heading}</span>
           </div>
 
-          <h2 className="font-serif italic text-4xl sm:text-5xl text-[#111111] leading-tight">
-            Crafting reliable systems from UI to database.
-          </h2>
+          <h2 className="font-serif italic text-[34px] sm:text-[40px] lg:text-[42px] text-[#111111] leading-[1.15]">
+              Building software<br />
+              that solves<br />
+              <span className="whitespace-nowrap">real-world problems.</span>
+            </h2>
 
           {/* Info Panel */}
           <div className="rounded-2xl border border-[#111111]/15 bg-[#faf8f5] p-5 space-y-3.5 shadow-sm">

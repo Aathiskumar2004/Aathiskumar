@@ -1,17 +1,17 @@
 /**
- * Centralized data for Aathis Kumar G. - Full Stack Developer Portfolio
+ * Centralized data for AATHIS KUMAR G - Full Stack Developer Portfolio
  * Easy to update, cleanly organized, strictly follows authentic specifications.
  */
 
 export const personalInfo = {
-  name: "Aathis Kumar G.",
+  name: "Aathis Kumar",
   brandName: "aathis.dev",
   role: "Full Stack Developer",
   shortRole: "FULL STACK DEVELOPER",
-  headline: "Hi, I'm Aathis Kumar G.",
-  subHeadline: "Turning ideas into reliable software.",
+  headline: "Hi, I'm Aathis Kumar G",
+  subHeadline: "Building solutions. Simplifying complexity.",
   description:
-    "I build practical web applications, scalable backend systems, and intuitive digital experiences using modern web technologies.",
+    "I build web and mobile applications, develop backend APIs, and create ERP solutions that simplify everyday business operations.",
   availability: "Open to opportunities",
   location: "Tamil Nadu, India",
   degree: "B.Sc. Computer Science",
@@ -28,17 +28,18 @@ export const personalInfo = {
 export const aboutData = {
   heading: "About Me",
   paragraphs: [
-    "I'm Aathis Kumar G., a Full Stack Developer with a Bachelor's degree in Computer Science and hands-on experience developing real-world web applications.",
+    "I'm Aathis Kumar. G, a Full Stack Developer with a Bachelor's degree in Computer Science and hands-on experience developing real-world web applications.",
     "I specialize in building responsive frontend interfaces, developing RESTful APIs, managing databases, and implementing complete application workflows using React.js, Node.js, Express.js, Laravel, PHP, and MySQL.",
     "Through my professional experience and personal projects, I have worked on ERP systems, employee management applications, school management systems, and e-commerce applications.",
     "I enjoy solving technical problems, learning new technologies, and transforming business requirements into reliable software solutions.",
     "My goal is to grow as a Software Engineer and contribute to impactful projects while continuously improving my technical skills.",
   ],
   infoPanel: [
-    { label: "Degree", value: "B.Sc. Computer Science" },
+    { label: "Education", value: "B.Sc. Computer Science" },
     { label: "Location", value: "Tamil Nadu, India" },
-    { label: "Focus", value: "Full Stack Development" },
-    { label: "Experience", value: "Professional development and real-world project experience" },
+    { label: "Specialization", value: "Full Stack Development" },
+    { label: "Current Role", value: "Junior Full Stack Developer" },
+    { label: "Availability", value: "Open to Opportunities" },
   ],
 };
 
@@ -223,7 +224,7 @@ export const softSkillsData = [
     description: "Prioritizing tasks and project deliverables systematically to meet milestones reliably.",
   },
   {
-    name: "Customer Service",
+    name: "Client Communication",
     description: "Empathetic communication during onsite implementations and user requirement discussions.",
   },
   {

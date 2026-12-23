@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowRight, MapPin } from "lucide-react";
+import { ArrowUpRight, MapPin } from "lucide-react";
 import { personalInfo } from "@/data/portfolioData";
 import HeroTerminal from "@/components/HeroTerminal";
 import { scrollToSection } from "@/lib/scroll";
@@ -22,28 +22,32 @@ export default function Hero() {
         >
           <div className="flex items-center gap-3">
             <span className="inline-block w-2 h-2 rounded-full bg-[#e63926]" />
-            <span>N° 01 — {personalInfo.shortRole}</span>
+            <span> {personalInfo.shortRole}</span>
           </div>
           <div className="flex flex-wrap items-center gap-4">
             <span className="inline-flex items-center gap-1.5">
               <MapPin className="w-3.5 h-3.5 text-[#e63926]" />
               {personalInfo.location}
             </span>
-            <span className="px-2.5 py-0.5 rounded-full border border-[#111111]/20 bg-[#faf8f5] text-[#111111]">
+            <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-[#111111]/20 bg-[#faf8f5] text-[#111111]">
+              <span className="relative flex h-2 w-2">
+                <span className="motion-safe:animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75" />
+                <span className="relative inline-flex rounded-full h-2 w-2 bg-green-500" />
+              </span>
               {personalInfo.availability}
             </span>
           </div>
         </motion.div>
 
         {/* Main Hero Grid: Oversized Title + Interactive Terminal Card */}
-        <div className="mt-8 sm:mt-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+       <div className="mt-8 sm:mt-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
           {/* Left: Oversized Display Name */}
-          <div className="lg:col-span-7 space-y-2">
+          <div className="lg:col-span-7 min-w-0 space-y-3 [container-type:inline-size]">
             <motion.h1
               initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
-              className="font-display font-extrabold uppercase tracking-tight leading-[0.88] text-[clamp(3.3rem,10vw,7.5rem)] text-[#111111]"
+              className="font-display font-extrabold uppercase tracking-tight leading-[0.95] text-[15.5cqw] text-[#111111] whitespace-nowrap"
             >
               AATHIS
             </motion.h1>
@@ -51,17 +55,21 @@ export default function Hero() {
             <motion.div
               initial={false}
               animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.7, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
-              className="w-fit max-w-full bg-[#e63926] px-4 sm:px-7 py-2 sm:py-3 shadow-sm"
+              transition={{
+                duration: 0.7,
+                delay: 0.12,
+                ease: [0.22, 1, 0.36, 1],
+              }}
+              className="w-full bg-[#e63926] px-[3cqw] py-[2cqw] shadow-sm"
             >
-              <span className="block font-display font-extrabold uppercase tracking-tight leading-[0.9] text-[clamp(2.8rem,9vw,6.8rem)] text-[#111111]">
+              <span className="block font-display font-extrabold uppercase tracking-tight leading-[1] text-[10.5cqw] text-[#111111] whitespace-nowrap text-center">
                 KUMAR G.
               </span>
             </motion.div>
           </div>
 
           {/* Right: Interactive Terminal / Code Card */}
-          <div className="lg:col-span-5">
+          <div className="lg:col-span-5 min-w-0">
             <HeroTerminal />
           </div>
         </div>
@@ -89,10 +97,10 @@ export default function Hero() {
                 e.preventDefault();
                 scrollToSection("work");
               }}
-              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-[#111111] text-[#faf8f5] font-medium text-sm hover:bg-[#e63926] transition-colors shadow-md"
+              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-[#111111] text-[#faf8f5] font-medium text-sm hover:bg-[#e63926] transition-all duration-300 hover:-translate-y-1 hover:shadow-lg shadow-md"
             >
               <span>Selected Work</span>
-              <ArrowRight className="w-4 h-4" />
+              <ArrowUpRight className="w-4 h-4" />
             </a>
             <a
               href="/contact"
@@ -100,9 +108,10 @@ export default function Hero() {
                 e.preventDefault();
                 scrollToSection("contact");
               }}
-              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full border border-[#111111]/25 bg-[#faf8f5] text-[#111111] font-medium text-sm hover:border-[#111111] transition-colors"
+              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full border border-[#111111]/25 bg-[#faf8f5] text-[#111111] font-medium text-sm hover:border-[#111111] transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
             >
               <span>Get in touch</span>
+              <ArrowUpRight className="w-4 h-4" />
             </a>
           </div>
         </motion.div>

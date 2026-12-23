@@ -31,11 +31,11 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata = {
-  title: "Aathis Kumar G. | Full Stack Developer",
+  title: "AATHIS KUMAR G | Full Stack Developer",
   description:
-    "Portfolio of Aathis Kumar G., a Full Stack Developer specializing in React.js, Next.js, Node.js, Laravel, and modern web application development.",
+    "Portfolio of AATHIS KUMAR G, a Full Stack Developer specializing in React.js, Next.js, Node.js, Laravel, and modern web application development.",
   keywords: [
-    "Aathis Kumar G.",
+    "AATHIS KUMAR G",
     "Full Stack Developer",
     "React Developer",
     "Node.js Developer",
@@ -44,22 +44,22 @@ export const metadata = {
     "Web Developer India",
     "Software Engineer",
   ],
-  authors: [{ name: "Aathis Kumar G." }],
-  creator: "Aathis Kumar G.",
+  authors: [{ name: "AATHIS KUMAR G" }],
+  creator: "AATHIS KUMAR G",
   openGraph: {
     type: "website",
     locale: "en_US",
     url: "https://aathis.dev",
-    title: "Aathis Kumar G. | Full Stack Developer",
+    title: "AATHIS KUMAR G | Full Stack Developer",
     description:
-      "Portfolio of Aathis Kumar G., a Full Stack Developer specializing in React.js, Next.js, Node.js, Laravel, and modern web application development.",
-    siteName: "Aathis Kumar G. Portfolio",
+      "Portfolio of AATHIS KUMAR G, a Full Stack Developer specializing in React.js, Next.js, Node.js, Laravel, and modern web application development.",
+    siteName: "AATHIS KUMAR G Portfolio",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Aathis Kumar G. | Full Stack Developer",
+    title: "AATHIS KUMAR G | Full Stack Developer",
     description:
-      "Portfolio of Aathis Kumar G., a Full Stack Developer specializing in React.js, Next.js, Node.js, Laravel, and modern web application development.",
+      "Portfolio of AATHIS KUMAR G, a Full Stack Developer specializing in React.js, Next.js, Node.js, Laravel, and modern web application development.",
   },
   robots: {
     index: true,
