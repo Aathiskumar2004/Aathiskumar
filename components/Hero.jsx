@@ -53,10 +53,10 @@ export default function Hero() {
             </motion.h1>
 
             <motion.div
-              initial={false}
-              animate={{ opacity: 1, x: 0 }}
+              initial={{ clipPath: "inset(0 100% 0 0)" }}
+              animate={{ clipPath: "inset(0 0% 0 0)" }}
               transition={{
-                duration: 0.7,
+                duration: 4.10,
                 delay: 0.12,
                 ease: [0.22, 1, 0.36, 1],
               }}
