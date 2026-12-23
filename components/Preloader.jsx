@@ -380,13 +380,14 @@ export default function Preloader() {
             </span>
 
             {/* K → KUMAR */}
-            <span className="ak-last-name">
+            <span className="ak-first-name">
               K
               <span className="ak-expand">UMAR</span>
             </span>
 
             {/* Red Dot */}
             <span className="ak-red-dot" />
+            <span className="ak-expand">G</span>
 
           </div>
 
