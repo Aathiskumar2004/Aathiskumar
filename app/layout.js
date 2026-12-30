@@ -1,5 +1,13 @@
-import { Syne, Playfair_Display, Inter, JetBrains_Mono } from "next/font/google";
+import {
+  Syne,
+  Playfair_Display,
+  Inter,
+  JetBrains_Mono,
+} from "next/font/google";
+
 import "./globals.css";
+
+// ==================== FONTS ====================
 
 const syne = Syne({
   subsets: ["latin"],
@@ -30,42 +38,117 @@ const jetbrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
+// ==================== WEBSITE CONFIG ====================
+
+const siteUrl = "https://aathiskumar.vercel.app/";
+
+const siteTitle = "AATHIS KUMAR G | Full Stack Developer";
+
+const siteDescription =
+  "Portfolio of AATHIS KUMAR G, a Full Stack Developer specializing in React.js, Next.js, Node.js, Laravel, and modern web application development.";
+
+// ==================== SEO METADATA ====================
+
 export const metadata = {
-  title: "AATHIS KUMAR G | Full Stack Developer",
-  description:
-    "Portfolio of AATHIS KUMAR G, a Full Stack Developer specializing in React.js, Next.js, Node.js, Laravel, and modern web application development.",
+  metadataBase: new URL(siteUrl),
+
+  title: siteTitle,
+
+  description: siteDescription,
+
+  applicationName: "AATHIS KUMAR G Portfolio",
+
+  // Canonical URL
+  alternates: {
+    canonical: siteUrl,
+  },
+
+  // Keywords
   keywords: [
     "AATHIS KUMAR G",
+    "Aathis Kumar",
+    "Aathiskumar",
+    "Aathiskumar Portfolio",
+    "Aathis Kumar Portfolio",
+    "Aathis Kumar G Portfolio",
+    "Aathis Kumar Full Stack Developer",
     "Full Stack Developer",
+    "MERN Stack Developer",
     "React Developer",
+    "React.js Developer",
+    "Next.js Developer",
     "Node.js Developer",
-    "Next.js",
-    "Laravel",
+    "Laravel Developer",
+    "Frontend Developer",
+    "Backend Developer",
+    "JavaScript Developer",
     "Web Developer India",
+    "Full Stack Developer Pollachi",
+    "Full Stack Developer Tamil Nadu",
     "Software Engineer",
+    "Software Developer",
   ],
-  authors: [{ name: "AATHIS KUMAR G" }],
+
+  // Author Information
+  authors: [
+    {
+      name: "AATHIS KUMAR G",
+      url: siteUrl,
+    },
+  ],
+
   creator: "AATHIS KUMAR G",
+
+  publisher: "AATHIS KUMAR G",
+
+  // Open Graph
   openGraph: {
     type: "website",
-    locale: "en_US",
-    url: "https://aathis.dev",
-    title: "AATHIS KUMAR G | Full Stack Developer",
-    description:
-      "Portfolio of AATHIS KUMAR G, a Full Stack Developer specializing in React.js, Next.js, Node.js, Laravel, and modern web application development.",
+    locale: "en_IN",
+    url: siteUrl,
+    title: siteTitle,
+    description: siteDescription,
     siteName: "AATHIS KUMAR G Portfolio",
   },
+
+  // Twitter Metadata
   twitter: {
     card: "summary_large_image",
-    title: "AATHIS KUMAR G | Full Stack Developer",
-    description:
-      "Portfolio of AATHIS KUMAR G, a Full Stack Developer specializing in React.js, Next.js, Node.js, Laravel, and modern web application development.",
+    title: siteTitle,
+    description: siteDescription,
   },
+
+  // Search Engine Crawling
   robots: {
     index: true,
     follow: true,
+
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
   },
+
+  // Website Favicon
+  icons: {
+    icon: "/icon.png",
+    shortcut: "/icon.png",
+  },
+
+  category: "technology",
 };
+
+// ==================== VIEWPORT ====================
+
+export const viewport = {
+  width: "device-width",
+  initialScale: 1,
+};
+
+// ==================== ROOT LAYOUT ====================
 
 export default function RootLayout({ children }) {
   return (
@@ -73,10 +156,6 @@ export default function RootLayout({ children }) {
       lang="en"
       className={`scroll-smooth ${syne.variable} ${playfairDisplay.variable} ${inter.variable} ${jetbrainsMono.variable}`}
     >
-      <head>
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <link rel="icon" href="/icon.png" type="image/svg+xml" />
-      </head>
       <body className="min-h-screen bg-[#f2efe9] text-[#111111] font-sans antialiased selection:bg-[#e63926] selection:text-[#faf8f5]">
         {children}
       </body>
